@@ -1,0 +1,3 @@
+numpy>=1.24
+# Only needed to regenerate assets/preview.png (scripts/make_preview.py):
+matplotlib>=3.6
